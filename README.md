@@ -1,0 +1,1 @@
+# scirpt-studio-auto-onboarding
